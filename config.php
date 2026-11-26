@@ -11,7 +11,7 @@ if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
 
-// Auto-logout jika tidak ada aktivitas selama 15 menit (900 detik)
+// Auto-logout jika tidak ada aktivitas selama 15 menit
 if (isset($_SESSION['last_activity']) && (time() - $_SESSION['last_activity'] > 900)) {
     session_unset();
     session_destroy();

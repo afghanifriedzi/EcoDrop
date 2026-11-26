@@ -25,7 +25,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $_SESSION['user_id']  = $user['id'];
             $_SESSION['nama']     = $user['nama'];
             $_SESSION['role']     = $user['role'];
-            $_SESSION['init_tab'] = true; // <-- TAMBAHKAN BARIS INI
+            $_SESSION['init_tab'] = true; 
             header("Location: dashboard.php");
             exit;
         } else {

@@ -74,7 +74,7 @@ while ($c = mysqli_fetch_assoc($qChart)) {
         </div>
 
         <div class="carousel-inner py-5">
-            <!-- Slide 1: Kampanye Utama -->
+            <!-- 1. Utama -->
             <div class="carousel-item active">
                 <div class="container py-2">
                     <div class="row align-items-center justify-content-center g-4">
@@ -107,7 +107,7 @@ while ($c = mysqli_fetch_assoc($qChart)) {
                 </div>
             </div>
 
-            <!-- Slide 2: Edukasi Pilah Sampah -->
+            <!-- 2. Pilah Sampah -->
             <div class="carousel-item">
                 <div class="container py-2">
                     <div class="row align-items-center justify-content-center g-4">
@@ -143,7 +143,7 @@ while ($c = mysqli_fetch_assoc($qChart)) {
                 </div>
             </div>
 
-            <!-- Slide 3: Layanan Jemput & Sembako -->
+            <!-- 3. Layanan Jemput -->
             <div class="carousel-item">
                 <div class="container py-2">
                     <div class="row align-items-center justify-content-center g-4">
@@ -220,7 +220,7 @@ while ($c = mysqli_fetch_assoc($qChart)) {
     </div>
 
     <div class="row g-4">
-        <!-- Leaderboard Kontributor -->
+        <!-- Papan Kontributor -->
         <div class="col-lg-7">
             <div class="card border-0 shadow-sm h-100">
                 <div class="card-header bg-white py-3">
