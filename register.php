@@ -2,6 +2,7 @@
 require 'config.php';
 
 if (isLoggedIn()) {
+    $_SESSION['flash_success'] = 'Akun warga berhasil dibuat! Silakan masuk dengan email dan password Anda.';
     header("Location: dashboard.php");
     exit;
 }
@@ -29,7 +30,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             mysqli_stmt_bind_param($stmt, "ssss", $nama, $email, $hash, $alamat);
 
             if (mysqli_stmt_execute($stmt)) {
-                header("Location: login.php?registered=1");
+               header("Location: login.php?registered=1");
                 exit;
             } else {
                 $error = "Terjadi kesalahan saat menyimpan data.";
